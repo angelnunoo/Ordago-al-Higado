@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0f172a"/>
+  <path d="M256 98c-67 0-122 55-122 122s55 122 122 122 122-55 122-122-55-122-122-122Zm0 242c-66 0-120-54-120-120s54-120 120-120 120 54 120 120-54 120-120 120Z" fill="#ffb703"/>
+  <text x="256" y="284" dominant-baseline="middle" text-anchor="middle" font-size="160" fill="#0f172a">🍺</text>
+</svg>
